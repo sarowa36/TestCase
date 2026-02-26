@@ -1,0 +1,1 @@
+export {default as loginFormComponent} from "./loginFormComponent.vue"

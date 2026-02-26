@@ -1,0 +1,1 @@
+export {default as sidebarComponent} from"./sidebarComponent.vue";
