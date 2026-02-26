@@ -6,6 +6,6 @@ import '@mdi/font/css/materialdesignicons.min.css'
 
 
 export default defineNuxtPlugin((nuxtApp) => {
-  const vuetify = createVuetify({ components,directives })
+  const vuetify = createVuetify({theme:{ defaultTheme:'light'}, components,directives })
   nuxtApp.vueApp.use(vuetify)
 })
